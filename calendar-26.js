@@ -31,11 +31,11 @@ let limit = videos.filter(e => e != "?").length;
 
 function storeOpened () {
     const doorsJSON = JSON.stringify(doors);
-    localStorage.setItem("doors", doorsJSON);
+    localStorage.setItem("doors26", doorsJSON);
 };
 
 function checkDoors () {
-    doors = JSON.parse(localStorage.getItem("doors")) ?? doors;
+    doors = JSON.parse(localStorage.getItem("doors26")) ?? doors;
     for (const door in doors) {
         const doorToOpen = document.getElementById(`door-${door}`);
         if (doors[door].opened) openDoor(null, door, doorToOpen);
